@@ -1,0 +1,6 @@
+﻿node_modules/
+.env
+*.log
+memory.json
+telegram-memory.json
+automation-log.json
